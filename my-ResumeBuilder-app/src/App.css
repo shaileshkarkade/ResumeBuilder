@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Form Section */
+.form-section {
+  flex: 1;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  max-height: 95vh;
+  overflow-y: auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-section h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-section h2 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #0077ff;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  padding: 10px 15px;
+  margin-top: 10px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 5px;
+  background: #0077ff;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #005fd1;
+}
+
+/* Education Box */
+.education-box {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.education-box button {
+  background: #dc3545;
+}
+
+.education-box button:hover {
+  background: #b02a37;
+}
+
+/* Error Message */
+p {
+  margin-top: 3px;
+}
+
+.form-section p {
+  color: red;
+  font-size: 13px;
+}
+
+/* Resume Preview */
+.preview {
+  flex: 1;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  min-height: 90vh;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.preview h1 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.preview h2 {
+  color: #0077ff;
+  border-bottom: 2px solid #0077ff;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+}
+
+.preview h3 {
+  color: #333;
+}
+
+.preview p {
+  color: #444;
+  margin: 5px 0;
+}
+
+.preview hr {
+  margin: 15px 0;
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .form-section,
+  .preview {
+    width: 100%;
+  }
+}
+
+/* Print / PDF */
+@media print {
+  .form-section {
+    display: none;
+  }
+
+  .preview {
+    width: 100%;
+    box-shadow: none;
+    border: none;
+  }
+}
+@media print {
+  .form-section {
+    display: none;
+  }
+
+  .preview {
+    width: 100%;
+    box-shadow: none;
+  }
+}

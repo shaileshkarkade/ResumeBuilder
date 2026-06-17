@@ -1,0 +1,21 @@
+import ProductCard from "./components/ProductCard";
+
+function App() {
+return (
+<div>
+
+  <ProductCard
+    name="Laptop"
+    price={50000}
+  />
+
+  <ProductCard
+    name="Mobile"
+    price={20000}
+  />
+
+ </div>   
+);
+}
+
+export default App;
